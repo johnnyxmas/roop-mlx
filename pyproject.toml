@@ -28,7 +28,7 @@ dependencies = [
     # 2026-11-05) converts each ONNX model to .aimodel on first use.  Pinned
     # exactly: both are beta.  Wheels need macOS 26+ (Darwin 25+); on older
     # systems they are skipped and the app keeps its CoreML/MLX routing.
-    "coreai-core==1.0.0b3; sys_platform == 'darwin' and platform_machine == 'arm64' and platform_release >= '25'",
+    "coreai-core==1.0.0; sys_platform == 'darwin' and platform_machine == 'arm64' and platform_release >= '25'",
     "coreai-onnx==1.2.1; sys_platform == 'darwin' and platform_machine == 'arm64' and platform_release >= '25'",
 
     # -- core numerics / image / video --
