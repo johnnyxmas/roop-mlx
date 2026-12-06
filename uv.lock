@@ -111,7 +111,7 @@ wheels = [
 
 [[package]]
 name = "coreai-core"
-version = "1.0.0b3"
+version = "1.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ml-dtypes" },
@@ -122,10 +122,10 @@ dependencies = [
     { name = "yuvio" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5d/7b/1cad36b0db24b23492c66ab614be55efa5644b7c8a6bc41e5a8a65e72138/coreai_core-1.0.0b3-cp311-cp311-macosx_26_0_arm64.whl", hash = "sha256:4d1f399a67f83973064ce46569c3932061e0be7c8f5c41b7a86f349a5d12dfd4", size = 21369825, upload-time = "2026-09-24T16:35:57.593Z" },
-    { url = "https://files.pythonhosted.org/packages/40/af/4a807a56030a2fe3cf18a83dae6a5871fcb89f9831e1e9e32b0ac30832db/coreai_core-1.0.0b3-cp312-cp312-macosx_26_0_arm64.whl", hash = "sha256:8db70074eb049b0a86bd263e137ea173f3298f7f1b60ec1a7f7c592f4c26c4a9", size = 21371930, upload-time = "2026-09-24T16:36:34.598Z" },
-    { url = "https://files.pythonhosted.org/packages/dc/8d/41e1dbb88af80c2171164ef3a762321c0efb6970677a3c0e26a0e98e0cab/coreai_core-1.0.0b3-cp313-cp313-macosx_26_0_arm64.whl", hash = "sha256:e9a11d353fadc81a2ce2fd64a487bd13c67979812a7722b81b40745bee1fcfad", size = 21371414, upload-time = "2026-09-24T16:37:05.977Z" },
-    { url = "https://files.pythonhosted.org/packages/41/bd/6920177225b19d34f2667999f0f6299fda74d3eb7d596fbc6a61ae575bb5/coreai_core-1.0.0b3-cp314-cp314-macosx_26_0_arm64.whl", hash = "sha256:fa053de93330c591ebf2ce00b6789da7721e30afb122618162249ab1e2c311c2", size = 21373162, upload-time = "2026-09-24T16:37:40.343Z" },
+    { url = "https://files.pythonhosted.org/packages/e3/76/d5a1e727d4d4d34a93b6e2566b167d1fd0c482a42b62c5fb7b091eb13b73/coreai_core-1.0.0-cp311-cp311-macosx_26_0_arm64.whl", hash = "sha256:256011de8826e3f984b6b6ad0cf39ee509d462910dad59f545a173f944a3e120", size = 21395901, upload-time = "2026-11-18T16:03:14.243Z" },
+    { url = "https://files.pythonhosted.org/packages/f3/a2/3a8962811144e937d74310bcb6319384b88f62dfb465141a50e2729ba6c0/coreai_core-1.0.0-cp312-cp312-macosx_26_0_arm64.whl", hash = "sha256:e27e94316b8dcdf846e6fdf98707b6c455b274043e0e681dff896ae0662437eb", size = 21398743, upload-time = "2026-11-18T16:03:21.166Z" },
+    { url = "https://files.pythonhosted.org/packages/23/0c/3b39bdc01479d445bcc0baf5ac89b6645eec1985f42bedb962f63201418b/coreai_core-1.0.0-cp313-cp313-macosx_26_0_arm64.whl", hash = "sha256:c195cad2a9017352023aef1904957a1aa3c47c02f91a95e0133af98b8b1ccc8e", size = 21397609, upload-time = "2026-11-18T16:03:28.743Z" },
+    { url = "https://files.pythonhosted.org/packages/38/83/c6763ffd698fd13cad438f0797886d8339426076b72695c491e8213f4170/coreai_core-1.0.0-cp314-cp314-macosx_26_0_arm64.whl", hash = "sha256:297eaecffe96f0a0173709d6a3dbece44cca3cafd10be9045fdf29baafa482cf", size = 21399632, upload-time = "2026-11-18T16:03:35.508Z" },
 ]
 
 [[package]]
@@ -1007,7 +1007,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "coreai-core", marker = "platform_machine == 'arm64' and platform_release >= '25' and sys_platform == 'darwin'", specifier = "==1.0.0b3" },
+    { name = "coreai-core", marker = "platform_machine == 'arm64' and platform_release >= '25' and sys_platform == 'darwin'", specifier = "==1.0.0" },
     { name = "coreai-onnx", marker = "platform_machine == 'arm64' and platform_release >= '25' and sys_platform == 'darwin'", specifier = "==1.2.1" },
     { name = "ftfy", specifier = ">=6.0,<7.0" },
     { name = "gradio", specifier = ">=6.7.0,<7.0" },
