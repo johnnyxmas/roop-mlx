@@ -104,7 +104,7 @@ ml-dtypes==0.7.0 ; platform_machine == 'arm64' and sys_platform == 'darwin'
     #   onnx
 mlx==0.32.5 ; platform_machine == 'arm64' and sys_platform == 'darwin'
     # via roop-mlx
-mlx-metal==0.32.4 ; platform_machine == 'arm64' and sys_platform == 'darwin'
+mlx-metal==0.32.5 ; platform_machine == 'arm64' and sys_platform == 'darwin'
     # via mlx
 networkx==3.6.1 ; python_full_version < '3.12' and platform_machine == 'arm64' and sys_platform == 'darwin'
     # via scikit-image
