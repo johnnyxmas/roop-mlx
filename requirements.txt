@@ -276,7 +276,7 @@ urllib3==2.8.0 ; platform_machine == 'arm64' and sys_platform == 'darwin'
     # via requests
 uvicorn==0.54.0 ; platform_machine == 'arm64' and sys_platform == 'darwin'
     # via gradio
-wcwidth==0.9.4 ; platform_machine == 'arm64' and sys_platform == 'darwin'
+wcwidth==0.9.6 ; platform_machine == 'arm64' and sys_platform == 'darwin'
     # via ftfy
 yuvio==1.6 ; platform_machine == 'arm64' and platform_release >= '25' and sys_platform == 'darwin'
     # via coreai-core
