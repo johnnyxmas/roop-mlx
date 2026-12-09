@@ -21,7 +21,7 @@ certifi==2026.10.23 ; platform_machine == 'arm64' and sys_platform == 'darwin'
     #   httpcore
     #   httpx
     #   requests
-charset-normalizer==3.5.2 ; platform_machine == 'arm64' and sys_platform == 'darwin'
+charset-normalizer==3.5.3 ; platform_machine == 'arm64' and sys_platform == 'darwin'
     # via requests
 click==8.5.1 ; platform_machine == 'arm64' and sys_platform == 'darwin'
     # via
