@@ -130,7 +130,7 @@ wheels = [
 
 [[package]]
 name = "coreai-onnx"
-version = "1.2.1"
+version = "1.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "coreai-core" },
@@ -139,9 +139,9 @@ dependencies = [
     { name = "onnx" },
     { name = "rich" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7a/17/1c33fad1903005214307d8a869465ba96f07159fd208989de366895e3392/coreai_onnx-1.2.1.tar.gz", hash = "sha256:059b7752eb7f05e1eb5d10ea54acf31e791e6303a4a36e432c33497a1da848b9", size = 228705, upload-time = "2026-10-15T06:36:53.216Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c0/4e/e41a26f407fda1f46650e5c0b25af6265917cea2d32845bdebf910aefbe5/coreai_onnx-1.3.0.tar.gz", hash = "sha256:5786ed44334d3c6224067c6ae02882da7b35ee51b28c266b92066f79d9e270a1", size = 640420, upload-time = "2026-12-17T15:19:58.335Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9a/22/ddec76995a805e7056e5b319de5da27b9ac7e4e595b59f19c7c5cb57bdb4/coreai_onnx-1.2.1-py3-none-any.whl", hash = "sha256:8e8b25ac060c3a675dc30372304459bd2d1ae1044e513bc84ecedccf4456cc8f", size = 131875, upload-time = "2026-10-15T06:36:51.666Z" },
+    { url = "https://files.pythonhosted.org/packages/d7/07/1911c040d84f732a6cc5151a490f7a930b69156c0498b938d80d50dfaded/coreai_onnx-1.3.0-py3-none-any.whl", hash = "sha256:aca4860f2ba1e66a6908999d5a7ef4e729c58f049fafc8fb9d942bb336cc7559", size = 148303, upload-time = "2026-12-17T15:19:57.185Z" },
 ]
 
 [[package]]
@@ -1008,7 +1008,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "coreai-core", marker = "platform_machine == 'arm64' and platform_release >= '25' and sys_platform == 'darwin'", specifier = "==1.0.0" },
-    { name = "coreai-onnx", marker = "platform_machine == 'arm64' and platform_release >= '25' and sys_platform == 'darwin'", specifier = "==1.2.1" },
+    { name = "coreai-onnx", marker = "platform_machine == 'arm64' and platform_release >= '25' and sys_platform == 'darwin'", specifier = "==1.3.0" },
     { name = "ftfy", specifier = ">=6.0,<7.0" },
     { name = "gradio", specifier = ">=6.7.0,<7.0" },
     { name = "markupsafe", specifier = ">=2.0,<4.0" },
