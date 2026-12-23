@@ -100,6 +100,7 @@ class ProcessMgr:
         "colorizer": "Frame_Colorizer",
         "filter_generic": "Frame_Filter",
         "removebg": "Frame_Masking",
+        "face_blur": "Frame_BlurFaces",
         "upscale": "Frame_Upscale",
     }
 

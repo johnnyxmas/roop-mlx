@@ -5,13 +5,24 @@ Handles the FaceFusion swappers: HyperSwap 1a/1b/1c_256 and AlphaFace 256
 vector directly (no emap projection) and return the swapped face plus a
 blend mask (the mask is not used by the caller).
 
-Both are fed the unit-norm embedding.  FaceFusion hands AlphaFace the raw
-ArcFace vector instead, but AlphaFace L2-normalises its source internally
--- verified on the shipped weights: the output is bit-identical for a 2x
-scaled vector, and raw vs unit-norm differ by 1.7e-5 -- so the choice
-cannot change the swap, while the raw vector WOULD break the identity
-weight: a +-0.35 shift against a norm-450 vector moved the output by
-0.0006, against 0.23 for the unit-norm one.
+Both are fed the unit-norm embedding, so one swapper-weight slider position
+means the same thing across every swap model.  AlphaFace L2-normalises its
+source internally (verified on the shipped weights: bit-identical for a 2x
+scaled vector, raw vs unit-norm within 1.7e-5), so the unit-vs-raw source
+choice cannot change the swap itself -- only the blend-space the weight
+lives in.
+
+FaceFusion 3.10.0 (Dec 2026) "corrected" its own AlphaFace swapper weight
+by feeding the raw ArcFace vector and blending the raw target (alphaface is
+deliberately absent from its target-normalisation list in
+balance_source_embedding), which makes the weight live upstream too.  This
+port predates that fix and keeps the unit-norm blend instead: a +-0.35
+shift against a norm-450 raw vector is a rounding error that AlphaFace's
+internal L2-norm then erases (0.0006 output delta, measured), whereas the
+same shift against a unit-norm vector is a real identity move (0.23).  Both
+are "live"; they differ quantitatively.  Keeping unit-norm matches how
+hyperswap and inswapper are fed here, so the slider stays consistent across
+models rather than matching upstream's raw-space curve for AlphaFace alone.
 
 Both share arcface_128 alignment at 256px; their pixel normalisation
 differs and lives in ProcessMgr.prepare_crop_frame (AlphaFace uses

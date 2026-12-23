@@ -164,7 +164,7 @@ All settings are stored in `config.yaml` and editable from the **⚙ Settings** 
 | Setting | Description |
 | --- | --- |
 | **Image Output Format** | Format for still-image results. `png`: lossless, larger files. `jpg`: lossy, much smaller. `webp`: good compression with optional lossless mode. |
-| **Video Codec** | FFmpeg codec for the final video. `auto`: VideoToolbox if available, else libx264. `libx264`/`libx265`: CPU H.264/H.265 — high quality, slower. `h264_videotoolbox`/`hevc_videotoolbox`: Apple hardware-encoded — faster, slightly lower quality per bitrate. `libvpx-vp9`: WebM/VP9, CPU-only. |
+| **Video Codec** | FFmpeg codec for the final video. `auto`: VideoToolbox if available, else libx264. `libx264`/`libx265`: CPU H.264/H.265 — high quality, slower. `libsvtav1`: CPU AV1 — best compression per bitrate, but CPU-bound (no hardware encoder on Apple Silicon). `h264_videotoolbox`/`hevc_videotoolbox`: Apple hardware-encoded — faster, slightly lower quality per bitrate. `libvpx-vp9`: WebM/VP9, CPU-only. |
 | **Video Output Format** | Container format. `mp4`: most compatible. `mkv`: best for unusual codec/audio combinations. `avi`: legacy. `webm`: pairs with libvpx-vp9. |
 | **Video Quality** | Quality value. For `libx264` / `libx265` this is CRF (lower = higher quality, default 14, typical 18–28). For VideoToolbox this is `-q:v` (higher = better). |
 | **Use OS temp folder** | Store extracted frames in the OS temp directory instead of the project folder. Helpful when your project drive is small. Temp files are cleared on reboot or via the Clean temp folder button. |
@@ -199,6 +199,19 @@ falls back to the previous backend; `ROOP_DISABLE_COREAI=1` turns it off.
 
 If `onnxruntime` is unavailable, everything falls back to the in-repo
 ONNX-to-MLX interpreter.
+
+### Deliberately not integrated
+
+- **InsightFace's newer swap models** (`inswapper-512-live`, and the `Cyn` /
+  `Dax` series sold through Picsi.ai) are **not open source** — since
+  2025-11-24 InsightFace routes the whole inswapper series through
+  `contact@insightface.ai` for licensing. There is no public ONNX to ship, so
+  they cannot be integrated here; adopting them would be a commercial license
+  decision, not a model download.
+- **FaceFusion 3.10's `deep_swapper`** is a catalog of per-celebrity identity
+  models (`druuzil/*`, `iperov/*`, …). These are exactly the non-consensual
+  likeness models this project's [conditions of use](#disclaimer-and-conditions-of-use)
+  prohibit, so they are not integrated on purpose.
 
 Run the test suite (model parity, compositing math, color pipeline) with:
 

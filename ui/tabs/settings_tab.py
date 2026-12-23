@@ -20,7 +20,7 @@ available_themes = [
 image_formats = ["jpg", "png", "webp"]
 video_formats = ["avi", "mkv", "mp4", "webm"]
 video_codecs = [
-    "auto", "libx264", "libx265", "libvpx-vp9",
+    "auto", "libx264", "libx265", "libvpx-vp9", "libsvtav1",
     "h264_videotoolbox", "hevc_videotoolbox",
 ]
 

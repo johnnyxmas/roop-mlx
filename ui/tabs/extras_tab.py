@@ -19,6 +19,8 @@ frame_filters_map = {
         "colorizer": {"subtype": "deoldify_stable"}
     },
     "Background remove": {"removebg": {"subtype": ""}},
+    "Face Blur (redact faces)": {"face_blur": {"subtype": "blur"}},
+    "Face Mosaic (redact faces)": {"face_blur": {"subtype": "mosaic"}},
     "Filter Stylize": {"filter_generic": {"subtype": "stylize"}},
     "Filter Detail Enhance": {"filter_generic": {"subtype": "detailenhance"}},
     "Filter Pencil Sketch": {"filter_generic": {"subtype": "pencil"}},
