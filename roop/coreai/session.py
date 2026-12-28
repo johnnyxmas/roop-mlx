@@ -95,6 +95,13 @@ def ensure_aimodel(model_path: str) -> str | None:
     Conversion runs in a child process (a crash in the beta runtime cannot
     take the app down) and only succeeds if the converter's precision check
     against ONNX Runtime passes.  Returns None on any failure.
+
+    ``--repair`` lets coreai-onnx apply known-safe rewrites for documented
+    Core AI limitations, chief among them promoting float16 programs to
+    float32.  Hyperswap 1a/1b/1c are fp16; coreai-onnx 1.3.0 flags fp16 as
+    partial support and the conversion fails without this (1.2.1 converted
+    them fine).  The promotion is semantics-preserving and re-verified
+    against ONNX Runtime by the converter.
     """
     out = aimodel_path(model_path)
     if os.path.isdir(out):
@@ -107,7 +114,7 @@ def ensure_aimodel(model_path: str) -> str | None:
     print(f"Converting {name} for Core AI (first use only)...")
     proc = subprocess.run(
         [sys.executable, "-m", "coreai_onnx._cli", "convert", model_path,
-         "-o", out, "--compute-unit", "ane"],
+         "-o", out, "--compute-unit", "ane", "--repair"],
         capture_output=True, text=True,
     )
     if proc.returncode != 0 or not os.path.isdir(out):
