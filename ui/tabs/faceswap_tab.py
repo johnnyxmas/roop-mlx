@@ -269,7 +269,10 @@ def faceswap_tab():
                         height=138,
                         columns=64,
                         object_fit="contain",
-                        interactive=False,
+                        # Gradio gates the Gallery `select` event on
+                        # `interactive`, so this must be True or clicking a
+                        # thumbnail never updates SELECTED_INPUT_FACE_INDEX.
+                        interactive=True,
                         elem_classes=["facestrip"],
                     )
                     target_faces = gr.Gallery(
@@ -279,7 +282,8 @@ def faceswap_tab():
                         height=138,
                         columns=64,
                         object_fit="contain",
-                        interactive=False,
+                        # Same as input_faces: select needs interactive=True.
+                        interactive=True,
                         elem_classes=["facestrip"],
                     )
                 with gr.Row():
